@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumière Estetikë — Tiranë</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SCROLL PROGRESS BAR -->
+  <div class="scroll-indicator" id="scrollBar"></div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ===================== NAV ===================== -->
+  <nav>
+    <a href="#" class="nav-logo">Lumière <span>Estetikë</span></a>
+    <ul class="nav-links">
+      <li><a href="#sherbime">Shërbime</a></li>
+      <li><a href="#rreth-nesh">Rreth Nesh</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#komente">Komente</a></li>
+    </ul>
+    <a href="#rezervim" class="nav-cta">Rezervo Tani</a>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="hero-tag">Tiranë, Shqipëri</div>
+      <h1 class="hero-title">
+        Bukuria<br>
+        <em>e vërtetë</em><br>
+        fillon këtu
+      </h1>
+      <p class="hero-sub">
+        Qendra jonë premium e estetikës ofron trajtime të avancuara të kujdesit të lëkurës,
+        duke kombinuar teknologjitë moderne me ekspertizën e certifikuar.
+      </p>
+      <div class="hero-buttons">
+        <a href="#rezervim" class="btn-primary">Rezervo Trajtim</a>
+        <a href="#sherbime" class="btn-ghost">Shiko Shërbime <span class="arrow">→</span></a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-image-wrap">
+        <div class="hero-decor"></div>
+        <div class="hero-float-card">
+          <div class="stat">500+</div>
+          <div class="stat-label">Klientë të Kënaqur</div>
+        </div>
+        <div class="hero-float-badge">
+          <span class="badge-num">8+</span>
+          <span class="badge-txt">Vjet Eksperiencë</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MARQUEE ===================== -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <div class="marquee-item">Kujdes Lëkure <span class="dot"></span></div>
+      <div class="marquee-item">Hidrataim Premium <span class="dot"></span></div>
+      <div class="marquee-item">Laser Trajtim <span class="dot"></span></div>
+      <div class="marquee-item">Anti-Aging <span class="dot"></span></div>
+      <div class="marquee-item">Microneedling <span class="dot"></span></div>
+      <div class="marquee-item">Peeling Kimik <span class="dot"></span></div>
+      <div class="marquee-item">Meso Terapi <span class="dot"></span></div>
+      <div class="marquee-item">Kujdes Lëkure <span class="dot"></span></div>
+      <div class="marquee-item">Hidrataim Premium <span class="dot"></span></div>
+      <div class="marquee-item">Laser Trajtim <span class="dot"></span></div>
+      <div class="marquee-item">Anti-Aging <span class="dot"></span></div>
+      <div class="marquee-item">Microneedling <span class="dot"></span></div>
+      <div class="marquee-item">Peeling Kimik <span class="dot"></span></div>
+      <div class="marquee-item">Meso Terapi <span class="dot"></span></div>
+    </div>
+  </div>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services" id="sherbime">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-tag">Çfarë Ofrojmë</div>
+        <h2 class="section-title">Shërbime <em>Eksluzive</em></h2>
+      </div>
+      <p class="section-subtitle">Protokolle të personalizuara për çdo lloj lëkure dhe çdo nevojë</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-num">01</div>
+        <span class="service-icon">✦</span>
+        <h3 class="service-name">Trajtim Facial Premium</h3>
+        <p class="service-desc">Procedurë e thellë pastrimi dhe hidratimi me produkte organike Swiss, e personalizuar sipas tipologjisë suaj.</p>
+        <div class="service-price">nga 4,500 ALL</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">02</div>
+        <span class="service-icon">◈</span>
+        <h3 class="service-name">Laser Anti-Aging</h3>
+        <p class="service-desc">Teknologjia më e fundit laser për rigjenerim kolageni, reduktim rrudhash dhe rinovim lëkure pa dhunim.</p>
+        <div class="service-price">nga 12,000 ALL</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">03</div>
+        <span class="service-icon">◇</span>
+        <h3 class="service-name">Meso Terapi</h3>
+        <p class="service-desc">Mikroinjeksione me vitamina, acide hialuronik dhe peptide aktivë për lëkurë të freskët dhe të ndritshme.</p>
+        <div class="service-price">nga 8,500 ALL</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">04</div>
+        <span class="service-icon">❋</span>
+        <h3 class="service-name">Peeling Kimik</h3>
+        <p class="service-desc">Formula eksfoliuese të nivelit klinik që eleminojnë njolla, skarifikime dhe teksturë të pabarabartë.</p>
+        <div class="service-price">nga 6,000 ALL</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">05</div>
+        <span class="service-icon">⬡</span>
+        <h3 class="service-name">Microneedling RF</h3>
+        <p class="service-desc">Kombinimi i microneedling me radiofrekuencë për stimulim maksimal të kolagenit dhe tensionim lëkure.</p>
+        <div class="service-price">nga 15,000 ALL</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">06</div>
+        <span class="service-icon">✿</span>
+        <h3 class="service-name">Paketa Rigjeneruese</h3>
+        <p class="service-desc">Seri trajtime të kombinuara 4–6 sesione të dizajnuara për rezultate transformuese afatgjata.</p>
+        <div class="service-price">nga 38,000 ALL</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about" id="rreth-nesh">
+    <div class="about-visual reveal">
+      <div class="about-img-main">
+        <div class="inner-deco"></div>
+      </div>
+      <div class="about-img-accent"></div>
+      <div class="about-quote-box">
+        <q>Bukuria nuk është një luksi — është kujdes për veten.</q>
+        <cite>— Dr. Arta Kelmendi</cite>
+      </div>
+    </div>
+    <div class="about-content reveal">
+      <div class="section-tag">Historia Jonë</div>
+      <h2 class="section-title">Ekspertizë e<br><em>vërtetë</em>, rezultate<br>të dukshme</h2>
+      <p class="about-text">
+        Themeluar në 2016 në zemër të Tiranës, Lumière Estetikë është kthyer në referencën kryesore
+        të kujdesit estetik premium në Shqipëri. Ekipi ynë i dermatologëve dhe estetistëve të certifikuar
+        kombinon metodologjitë bashkëkohore me protokollet më të reja ndërkombëtare për të siguruar
+        trajtime me rezultate të matshme dhe afatgjata.
+      </p>
+      <div class="about-features">
+        <div class="feature-item">
+          <div class="feature-icon">🏆</div>
+          <div class="feature-text">
+            <h4>Çertifikuar</h4>
+            <p>Ekip mjekësor i licensuar dhe i certifikuar ndërkombëtarisht</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🔬</div>
+          <div class="feature-text">
+            <h4>Teknologji</h4>
+            <p>Pajisje nga markat kryesore globale të estetikës mjekësore</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🌿</div>
+          <div class="feature-text">
+            <h4>Produkte Bio</h4>
+            <p>Linja ekskluzive organike Swiss pa parabene apo kimikate</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">💛</div>
+          <div class="feature-text">
+            <h4>Personalizim</h4>
+            <p>Çdo protokol hartohet sipas nevojave specifike të klientit</p>
+          </div>
+        </div>
+      </div>
+      <a href="#rezervim" class="btn-primary btn-inline">Konsultim Falas →</a>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section class="gallery" id="galeria">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-tag">Ambienti Ynë</div>
+        <h2 class="section-title">Një hapësirë<br><em>e veçantë</em></h2>
+      </div>
+      <p class="section-subtitle">Dizajnuar për qetësi, rehat dhe eksperiencë premium</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item g-span2">
+        <div class="gallery-fill g1">
+          <div class="gallery-fill-inner"><span class="glyph">✦</span></div>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-overlay-text">Salla Kryesore</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-fill g2">
+          <div class="gallery-fill-inner"><span class="glyph">◈</span></div>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-overlay-text">Kabina Laser</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-fill g3">
+          <div class="gallery-fill-inner"><span class="glyph">◇</span></div>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-overlay-text">Recepsioni</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-fill g4">
+          <div class="gallery-fill-inner"><span class="glyph">❋</span></div>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-overlay-text">Zona Relaksi</span></div>
+      </div>
+      <div class="gallery-item g-span2">
+        <div class="gallery-fill g5">
+          <div class="gallery-fill-inner"><span class="glyph">⬡</span></div>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-overlay-text">Trajtim Facial</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-fill g6">
+          <div class="gallery-fill-inner"><span class="glyph">✿</span></div>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-overlay-text">Produktet Tona</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonials" id="komente">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-tag">Çfarë Thonë</div>
+        <h2 class="section-title testi-title">Klientët tanë<br><em>flasin</em></h2>
+      </div>
+      <p class="section-subtitle testi-sub">Mbi 500 klientë na besojnë kujdesin e tyre estetik</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Pas dy seancave me Meso Terapi lëkura ime ndryshoi completisht. Jam shumë e kënaqur dhe do ta rekomandoja pa hezitim tek çdo grua."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">A</div>
+          <div>
+            <div class="testi-name">Albana Hoxha</div>
+            <div class="testi-loc">Tiranë</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Ambienti është mrekullueshëm dhe stafi shumë profesional. Trajtimi anti-aging me laser dha rezultate që nuk i prisja kaq shpejt!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">M</div>
+          <div>
+            <div class="testi-name">Miranda Çela</div>
+            <div class="testi-loc">Tiranë</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"E vetmja qendër ku ndihem si paciente e trajtuar me dinjitet. Konsultimi i parë falas ma dha besimin e duhur për të vazhduar trajtimet."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">E</div>
+          <div>
+            <div class="testi-name">Elona Berisha</div>
+            <div class="testi-loc">Durrës</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BOOKING ===================== -->
+  <section class="booking" id="rezervim">
+    <div class="booking-info reveal">
+      <div class="section-tag">Na Kontaktoni</div>
+      <h2 class="section-title">Rezervo<br><em>konsultimin</em><br>tënd falas</h2>
+      <p class="booking-intro">
+        Ekipi ynë është i disponueshëm 6 ditë në javë për t'ju ndihmuar të zgjidhni trajtimin
+        ideal sipas nevojave tuaja. Rezervimi juaj konfirmohet brenda 24 orëve.
+      </p>
+      <ul class="contact-list">
+        <li>
+          <span class="ci">📍</span>
+          <div>
+            <strong>Adresa</strong>
+            <span>Rruga Myslym Shyri, Pallati Rozafa, Tiranë 1001</span>
+          </div>
+        </li>
+        <li>
+          <span class="ci">📞</span>
+          <div>
+            <strong>Telefon / WhatsApp</strong>
+            <span>+355 69 XXX XXXX</span>
+          </div>
+        </li>
+        <li>
+          <span class="ci">🕐</span>
+          <div>
+            <strong>Orari</strong>
+            <span>E Hënë–E Shtunë: 09:00 – 20:00</span>
+          </div>
+        </li>
+        <li>
+          <span class="ci">✉</span>
+          <div>
+            <strong>Email</strong>
+            <span>info@lumiere-estetike.al</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="booking-form reveal">
+      <h3 class="form-title">Formulari i Rezervimit</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="emri">Emri</label>
+          <input type="text" id="emri" placeholder="Emri juaj">
+        </div>
+        <div class="form-group">
+          <label for="mbiemri">Mbiemri</label>
+          <input type="text" id="mbiemri" placeholder="Mbiemri juaj">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="telefoni">Numri i Telefonit</label>
+        <input type="tel" id="telefoni" placeholder="+355 6X XXX XXXX">
+      </div>
+      <div class="form-group">
+        <label for="sherbimi">Shërbimi i Dëshiruar</label>
+        <select id="sherbimi">
+          <option>Zgjidhni shërbimin...</option>
+          <option>Trajtim Facial Premium</option>
+          <option>Laser Anti-Aging</option>
+          <option>Meso Terapi</option>
+          <option>Peeling Kimik</option>
+          <option>Microneedling RF</option>
+          <option>Paketa Rigjeneruese</option>
+          <option>Konsultim Falas</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="data">Data e Preferuar</label>
+        <input type="date" id="data">
+      </div>
+      <div class="form-group">
+        <label for="mesazhi">Mesazh (Opsional)</label>
+        <textarea id="mesazhi" placeholder="Na tregoni më shumë rreth nevojave tuaja..."></textarea>
+      </div>
+      <button class="form-submit" id="submitBtn">Dërgo Rezervimin</button>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">Lumière <span>Estetikë</span></a>
+        <p>Qendra premium e estetikës dhe kujdesit të lëkurës në Tiranë. Ekspertizë, teknologji dhe produkte të nivelit botëror.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-pill">ig</a>
+          <a href="#" class="social-pill">fb</a>
+          <a href="#" class="social-pill">tk</a>
+          <a href="#" class="social-pill">yt</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Shërbime</h5>
+        <ul>
+          <li>Trajtim Facial</li>
+          <li>Laser Anti-Aging</li>
+          <li>Meso Terapi</li>
+          <li>Peeling Kimik</li>
+          <li>Microneedling RF</li>
+          <li>Paketa Premium</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Lidhje</h5>
+        <ul>
+          <li>Rreth Nesh</li>
+          <li>Ekipi Ynë</li>
+          <li>Galeria</li>
+          <li>Blog &amp; Këshilla</li>
+          <li>Çmimet</li>
+          <li>Kontakt</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Informacion</h5>
+        <ul>
+          <li>Politika e Privatësisë</li>
+          <li>Termat &amp; Kushtet</li>
+          <li>FAQ</li>
+          <li>Punëso me Ne</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Lumière Estetikë &mdash; Të gjitha të drejtat e rezervuara</p>
+      <p>Dizajnuar me &#9825; në Tiranë</p>
+    </div>
+  </footer>
+
+  <script>
+    // Custom Cursor
+    const cursor = document.getElementById('cursor');
+    const ring = document.getElementById('cursorRing');
+
+    document.addEventListener('mousemove', function(e) {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top  = e.clientY + 'px';
+      setTimeout(function() {
+        ring.style.left = e.clientX + 'px';
+        ring.style.top  = e.clientY + 'px';
+      }, 80);
+    });
+
+    // Scroll Progress Bar
+    window.addEventListener('scroll', function() {
+      var scrolled = window.scrollY;
+      var total    = document.body.scrollHeight - window.innerHeight;
+      var pct      = (scrolled / total) * 100;
+      document.getElementById('scrollBar').style.width = pct + '%';
+    });
+
+    // Reveal on Scroll (IntersectionObserver)
+    var reveals = document.querySelectorAll('.reveal');
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          setTimeout(function() {
+            entry.target.classList.add('visible');
+          }, 100);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    reveals.forEach(function(el) {
+      observer.observe(el);
+    });
+
+    // Form Submit
+    document.getElementById('submitBtn').addEventListener('click', function() {
+      alert('Faleminderit! Do t\'ju kontaktojmë brenda 24 orëve.');
+    });
+  </script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumière Estetikë — Tiranë</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SCROLL PROGRESS BAR -->
+  <div class="scroll-indicator" id="scrollBar"></div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ===================== NAV ===================== -->
+  <nav>
+    <a href="#" class="nav-logo">Lumière <span>Estetikë</span></a>
+    <ul class="nav-links">
+      <li><a href="#sherbime">Shërbime</a></li>
+      <li><a href="#rreth-nesh">Rreth Nesh</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#komente">Komente</a></li>
+    </ul>
+    <a href="#rezervim" class="nav-cta">Rezervo Tani</a>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="hero-tag">Tiranë, Shqipëri</div>
+      <h1 class="hero-title">
+        Bukuria<br>
+        <em>e vërtetë</em><br>
+        fillon këtu
+      </h1>
+      <p class="hero-sub">
+        Qendra jonë premium e estetikës ofron trajtime të avancuara të kujdesit të lëkurës,
+        duke kombinuar teknologjitë moderne me ekspertizën e certifikuar.
+      </p>
+      <div class="hero-buttons">
+        <a href="#rezervim" class="btn-primary">Rezervo Trajtim</a>
+        <a href="#sherbime" class="btn-ghost">Shiko Shërbime <span class="arrow">→</span></a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-image-wrap">
+        <div class="hero-decor"></div>
+        <div class="hero-float-card">
+          <div class="stat">500+</div>
+          <div class="stat-label">Klientë të Kënaqur</div>
+        </div>
+        <div class="hero-float-badge">
+          <span class="badge-num">8+</span>
+          <span class="badge-txt">Vjet Eksperiencë</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MARQUEE ===================== -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <div class="marquee-item">Kujdes Lëkure <span class="dot"></span></div>
+      <div class="marquee-item">Hidrataim Premium <span class="dot"></span></div>
+      <div class="marquee-item">Laser Trajtim <span class="dot"></span></div>
+      <div class="marquee-item">Anti-Aging <span class="dot"></span></div>
+      <div class="marquee-item">Microneedling <span class="dot"></span></div>
+      <div class="marquee-item">Peeling Kimik <span class="dot"></span></div>
+      <div class="marquee-item">Meso Terapi <span class="dot"></span></div>
+      <div class="marquee-item">Kujdes Lëkure <span class="dot"></span></div>
+      <div class="marquee-item">Hidrataim Premium <span class="dot"></span></div>
+      <div class="marquee-item">Laser Trajtim <span class="dot"></span></div>
+      <div class="marquee-item">Anti-Aging <span class="dot"></span></div>
+      <div class="marquee-item">Microneedling <span class="dot"></span></div>
+      <div class="marquee-item">Peeling Kimik <span class="dot"></span></div>
+      <div class="marquee-item">Meso Terapi <span class="dot"></span></div>
+    </div>
+  </div>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services" id="sherbime">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-tag">Çfarë Ofrojmë</div>
+        <h2 class="section-title">Shërbime <em>Eksluzive</em></h2>
+      </div>
+      <p class="section-subtitle">Protokolle të personalizuara për çdo lloj lëkure dhe çdo nevojë</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-num">01</div>
+        <span class="service-icon">✦</span>
+        <h3 class="service-name">Trajtim Facial Premium</h3>
+        <p class="service-desc">Procedurë e thellë pastrimi dhe hidratimi me produkte organike Swiss, e personalizuar sipas tipologjisë suaj.</p>
+        <div class="service-price">nga 4,500 ALL</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">02</div>
+        <span class="service-icon">◈</span>
+        <h3 class="service-name">Laser Anti-Aging</h3>
+        <p class="service-desc">Teknologjia më e fundit laser për rigjenerim kolageni, reduktim rrudhash dhe rinovim lëkure pa dhunim.</p>
+        <div class="service-price">nga 12,000 ALL</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">03</div>
+        <span class="service-icon">◇</span>
+        <h3 class="service-name">Meso Terapi</h3>
+        <p class="service-desc">Mikroinjeksione me vitamina, acide hialuronik dhe peptide aktivë për lëkurë të freskët dhe të ndritshme.</p>
+        <div class="service-price">nga 8,500 ALL</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">04</div>
+        <span class="service-icon">❋</span>
+        <h3 class="service-name">Peeling Kimik</h3>
+        <p class="service-desc">Formula eksfoliuese të nivelit klinik që eleminojnë njolla, skarifikime dhe teksturë të pabarabartë.</p>
+        <div class="service-price">nga 6,000 ALL</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">05</div>
+        <span class="service-icon">⬡</span>
+        <h3 class="service-name">Microneedling RF</h3>
+        <p class="service-desc">Kombinimi i microneedling me radiofrekuencë për stimulim maksimal të kolagenit dhe tensionim lëkure.</p>
+        <div class="service-price">nga 15,000 ALL</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">06</div>
+        <span class="service-icon">✿</span>
+        <h3 class="service-name">Paketa Rigjeneruese</h3>
+        <p class="service-desc">Seri trajtime të kombinuara 4–6 sesione të dizajnuara për rezultate transformuese afatgjata.</p>
+        <div class="service-price">nga 38,000 ALL</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about" id="rreth-nesh">
+    <div class="about-visual reveal">
+      <div class="about-img-main">
+        <div class="inner-deco"></div>
+      </div>
+      <div class="about-img-accent"></div>
+      <div class="about-quote-box">
+        <q>Bukuria nuk është një luksi — është kujdes për veten.</q>
+        <cite>— Dr. Arta Kelmendi</cite>
+      </div>
+    </div>
+    <div class="about-content reveal">
+      <div class="section-tag">Historia Jonë</div>
+      <h2 class="section-title">Ekspertizë e<br><em>vërtetë</em>, rezultate<br>të dukshme</h2>
+      <p class="about-text">
+        Themeluar në 2016 në zemër të Tiranës, Lumière Estetikë është kthyer në referencën kryesore
+        të kujdesit estetik premium në Shqipëri. Ekipi ynë i dermatologëve dhe estetistëve të certifikuar
+        kombinon metodologjitë bashkëkohore me protokollet më të reja ndërkombëtare për të siguruar
+        trajtime me rezultate të matshme dhe afatgjata.
+      </p>
+      <div class="about-features">
+        <div class="feature-item">
+          <div class="feature-icon">🏆</div>
+          <div class="feature-text">
+            <h4>Çertifikuar</h4>
+            <p>Ekip mjekësor i licensuar dhe i certifikuar ndërkombëtarisht</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🔬</div>
+          <div class="feature-text">
+            <h4>Teknologji</h4>
+            <p>Pajisje nga markat kryesore globale të estetikës mjekësore</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🌿</div>
+          <div class="feature-text">
+            <h4>Produkte Bio</h4>
+            <p>Linja ekskluzive organike Swiss pa parabene apo kimikate</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">💛</div>
+          <div class="feature-text">
+            <h4>Personalizim</h4>
+            <p>Çdo protokol hartohet sipas nevojave specifike të klientit</p>
+          </div>
+        </div>
+      </div>
+      <a href="#rezervim" class="btn-primary btn-inline">Konsultim Falas →</a>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section class="gallery" id="galeria">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-tag">Ambienti Ynë</div>
+        <h2 class="section-title">Një hapësirë<br><em>e veçantë</em></h2>
+      </div>
+      <p class="section-subtitle">Dizajnuar për qetësi, rehat dhe eksperiencë premium</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item g-span2">
+        <div class="gallery-fill g1">
+          <div class="gallery-fill-inner"><span class="glyph">✦</span></div>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-overlay-text">Salla Kryesore</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-fill g2">
+          <div class="gallery-fill-inner"><span class="glyph">◈</span></div>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-overlay-text">Kabina Laser</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-fill g3">
+          <div class="gallery-fill-inner"><span class="glyph">◇</span></div>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-overlay-text">Recepsioni</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-fill g4">
+          <div class="gallery-fill-inner"><span class="glyph">❋</span></div>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-overlay-text">Zona Relaksi</span></div>
+      </div>
+      <div class="gallery-item g-span2">
+        <div class="gallery-fill g5">
+          <div class="gallery-fill-inner"><span class="glyph">⬡</span></div>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-overlay-text">Trajtim Facial</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-fill g6">
+          <div class="gallery-fill-inner"><span class="glyph">✿</span></div>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-overlay-text">Produktet Tona</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonials" id="komente">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-tag">Çfarë Thonë</div>
+        <h2 class="section-title testi-title">Klientët tanë<br><em>flasin</em></h2>
+      </div>
+      <p class="section-subtitle testi-sub">Mbi 500 klientë na besojnë kujdesin e tyre estetik</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Pas dy seancave me Meso Terapi lëkura ime ndryshoi completisht. Jam shumë e kënaqur dhe do ta rekomandoja pa hezitim tek çdo grua."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">A</div>
+          <div>
+            <div class="testi-name">Albana Hoxha</div>
+            <div class="testi-loc">Tiranë</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Ambienti është mrekullueshëm dhe stafi shumë profesional. Trajtimi anti-aging me laser dha rezultate që nuk i prisja kaq shpejt!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">M</div>
+          <div>
+            <div class="testi-name">Miranda Çela</div>
+            <div class="testi-loc">Tiranë</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"E vetmja qendër ku ndihem si paciente e trajtuar me dinjitet. Konsultimi i parë falas ma dha besimin e duhur për të vazhduar trajtimet."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">E</div>
+          <div>
+            <div class="testi-name">Elona Berisha</div>
+            <div class="testi-loc">Durrës</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BOOKING ===================== -->
+  <section class="booking" id="rezervim">
+    <div class="booking-info reveal">
+      <div class="section-tag">Na Kontaktoni</div>
+      <h2 class="section-title">Rezervo<br><em>konsultimin</em><br>tënd falas</h2>
+      <p class="booking-intro">
+        Ekipi ynë është i disponueshëm 6 ditë në javë për t'ju ndihmuar të zgjidhni trajtimin
+        ideal sipas nevojave tuaja. Rezervimi juaj konfirmohet brenda 24 orëve.
+      </p>
+      <ul class="contact-list">
+        <li>
+          <span class="ci">📍</span>
+          <div>
+            <strong>Adresa</strong>
+            <span>Rruga Myslym Shyri, Pallati Rozafa, Tiranë 1001</span>
+          </div>
+        </li>
+        <li>
+          <span class="ci">📞</span>
+          <div>
+            <strong>Telefon / WhatsApp</strong>
+            <span>+355 69 XXX XXXX</span>
+          </div>
+        </li>
+        <li>
+          <span class="ci">🕐</span>
+          <div>
+            <strong>Orari</strong>
+            <span>E Hënë–E Shtunë: 09:00 – 20:00</span>
+          </div>
+        </li>
+        <li>
+          <span class="ci">✉</span>
+          <div>
+            <strong>Email</strong>
+            <span>info@lumiere-estetike.al</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="booking-form reveal">
+      <h3 class="form-title">Formulari i Rezervimit</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="emri">Emri</label>
+          <input type="text" id="emri" placeholder="Emri juaj">
+        </div>
+        <div class="form-group">
+          <label for="mbiemri">Mbiemri</label>
+          <input type="text" id="mbiemri" placeholder="Mbiemri juaj">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="telefoni">Numri i Telefonit</label>
+        <input type="tel" id="telefoni" placeholder="+355 6X XXX XXXX">
+      </div>
+      <div class="form-group">
+        <label for="sherbimi">Shërbimi i Dëshiruar</label>
+        <select id="sherbimi">
+          <option>Zgjidhni shërbimin...</option>
+          <option>Trajtim Facial Premium</option>
+          <option>Laser Anti-Aging</option>
+          <option>Meso Terapi</option>
+          <option>Peeling Kimik</option>
+          <option>Microneedling RF</option>
+          <option>Paketa Rigjeneruese</option>
+          <option>Konsultim Falas</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="data">Data e Preferuar</label>
+        <input type="date" id="data">
+      </div>
+      <div class="form-group">
+        <label for="mesazhi">Mesazh (Opsional)</label>
+        <textarea id="mesazhi" placeholder="Na tregoni më shumë rreth nevojave tuaja..."></textarea>
+      </div>
+      <button class="form-submit" id="submitBtn">Dërgo Rezervimin</button>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">Lumière <span>Estetikë</span></a>
+        <p>Qendra premium e estetikës dhe kujdesit të lëkurës në Tiranë. Ekspertizë, teknologji dhe produkte të nivelit botëror.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-pill">ig</a>
+          <a href="#" class="social-pill">fb</a>
+          <a href="#" class="social-pill">tk</a>
+          <a href="#" class="social-pill">yt</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Shërbime</h5>
+        <ul>
+          <li>Trajtim Facial</li>
+          <li>Laser Anti-Aging</li>
+          <li>Meso Terapi</li>
+          <li>Peeling Kimik</li>
+          <li>Microneedling RF</li>
+          <li>Paketa Premium</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Lidhje</h5>
+        <ul>
+          <li>Rreth Nesh</li>
+          <li>Ekipi Ynë</li>
+          <li>Galeria</li>
+          <li>Blog &amp; Këshilla</li>
+          <li>Çmimet</li>
+          <li>Kontakt</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Informacion</h5>
+        <ul>
+          <li>Politika e Privatësisë</li>
+          <li>Termat &amp; Kushtet</li>
+          <li>FAQ</li>
+          <li>Punëso me Ne</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Lumière Estetikë &mdash; Të gjitha të drejtat e rezervuara</p>
+      <p>Dizajnuar me &#9825; në Tiranë</p>
+    </div>
+  </footer>
+
+  <script>
+    // Custom Cursor
+    const cursor = document.getElementById('cursor');
+    const ring = document.getElementById('cursorRing');
+
+    document.addEventListener('mousemove', function(e) {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top  = e.clientY + 'px';
+      setTimeout(function() {
+        ring.style.left = e.clientX + 'px';
+        ring.style.top  = e.clientY + 'px';
+      }, 80);
+    });
+
+    // Scroll Progress Bar
+    window.addEventListener('scroll', function() {
+      var scrolled = window.scrollY;
+      var total    = document.body.scrollHeight - window.innerHeight;
+      var pct      = (scrolled / total) * 100;
+      document.getElementById('scrollBar').style.width = pct + '%';
+    });
+
+    // Reveal on Scroll (IntersectionObserver)
+    var reveals = document.querySelectorAll('.reveal');
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          setTimeout(function() {
+            entry.target.classList.add('visible');
+          }, 100);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    reveals.forEach(function(el) {
+      observer.observe(el);
+    });
+
+    // Form Submit
+    document.getElementById('submitBtn').addEventListener('click', function() {
+      alert('Faleminderit! Do t\'ju kontaktojmë brenda 24 orëve.');
+    });
+  </script>
+
+</body>
+</html>
